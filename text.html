@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>João Lucas Ferreira - Programador</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px;
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    button {
+      background-color: #2980b9;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #3498db;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>João Lucas Ferreira</h1>
+    <p>Programador apaixonado por tecnologia e inovação</p>
+  </header>
+
+  <section>
+    <h2>Sobre Mim</h2>
+    <p>Olá! Meu nome é João Lucas Ferreira. Sou um programador dedicado com experiência em desenvolvimento web, JavaScript, e tecnologias modernas. Gosto de criar soluções criativas e eficientes para problemas do mundo real.</p>
+    
+    <h2>Habilidades</h2>
+    <ul>
+      <li>JavaScript, HTML, CSS</li>
+      <li>React, Node.js</li>
+      <li>Git, GitHub</li>
+      <li>APIs REST</li>
+    </ul>
+
+    <h2>Contato</h2>
+    <p>Email: joaolucas@email.com</p>
+    <button onclick="mostrarMensagem()">Fale comigo</button>
+    <p id="mensagem"></p>
+  </section>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").innerText = "Obrigado por visitar meu site! Em breve entrarei em contato.";
+    }
+  </script>
+</body>
+</html>
